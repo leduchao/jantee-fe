@@ -35,3 +35,7 @@
   justify-content: flex-end;
   gap: 0.25rem;
 }
+
+.no-caret::after {
+  display: none !important;
+}

@@ -1,6 +1,6 @@
 "use client";
 
-import { Button, Form, Image, Stack } from "react-bootstrap";
+import { Button, Dropdown, Form, Image, Stack } from "react-bootstrap";
 import styles from "./index.module.css";
 import { AppConstants } from "../../../../lib/app-constants";
 import { fakeMessages } from "@/fake-datas/fake-messages";
@@ -75,12 +75,32 @@ export function ChatArea({ conversationId }: ChatAreaProps) {
           <Button size="sm" variant="link" className="text-body p-0">
             <i className="bi bi-camera-video" style={{ fontSize: "20px" }}></i>
           </Button>
-          <Button size="sm" variant="link" className="text-body p-0">
-            <i
-              className="bi bi-three-dots-vertical"
-              style={{ fontSize: "20px" }}
-            ></i>
-          </Button>
+
+          <Dropdown align="end">
+            <Dropdown.Toggle
+              as={Button}
+              size="sm"
+              variant="link"
+              className={`text-body p-0 border-0 shadow-none ${styles["no-caret"]}`}
+            >
+              <i
+                className="bi bi-three-dots-vertical"
+                style={{ fontSize: "20px" }}
+              ></i>
+            </Dropdown.Toggle>
+
+            <Dropdown.Menu>
+              <Dropdown.Item onClick={() => console.log("View profile")}>
+                View profile
+              </Dropdown.Item>
+              <Dropdown.Item onClick={() => console.log("Mute chat")}>
+                Mute chat
+              </Dropdown.Item>
+              <Dropdown.Item onClick={() => console.log("Delete chat")}>
+                Delete chat
+              </Dropdown.Item>
+            </Dropdown.Menu>
+          </Dropdown>
         </Stack>
       </Stack>
 
