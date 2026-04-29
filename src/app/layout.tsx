@@ -28,7 +28,8 @@ export default function RootLayout({
       className={`${fontSans.variable} ${fontMono.variable}`}
       data-bs-theme="dark"
     >
-      <body className="bg-secondary overflow-hidden">
+      <body className="overflow-hidden">
+      {/* <body className="bg-secondary overflow-hidden"> */}
         <main className="h-100">{children}</main>
       </body>
     </html>

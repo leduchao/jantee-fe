@@ -29,7 +29,8 @@ export const conversations: Conversation[] = [
     id: 2,
     username: "Hoai Lam",
     lastMessage: "Hey, how are you?",
-    avatarUrl: AppConstants.DEFAULT_AVATAR_URL,
+    avatarUrl:
+      "https://s120-25-ava-talk.zadn.vn/204/0260d3c916f682c529fecf34db581195.jpg?key=FNSVpSF4qNXX-75O2pptow&time=1782099237",
     createdAt: minutesAgo(5),
     lastMessageFromMe: true,
     lastMessageStatus: "sent",
@@ -49,7 +50,8 @@ export const conversations: Conversation[] = [
     id: 4,
     username: "Viet Nguyen",
     lastMessage: "Hey, how are you?",
-    avatarUrl: AppConstants.DEFAULT_AVATAR_URL,
+    avatarUrl:
+      "https://s120-25-ava-talk.zadn.vn/155/dc8f89440c36717b206ee3241967bea2.jpg?key=tmPJpaPMZ7hJvI5YWttymA&time=1782099237",
     createdAt: daysAgo(2),
     lastMessageFromMe: false,
     lastMessageStatus: "sent",
@@ -59,7 +61,8 @@ export const conversations: Conversation[] = [
     id: 5,
     username: "Trang Tran",
     lastMessage: "Hey, how are you?",
-    avatarUrl: AppConstants.DEFAULT_AVATAR_URL,
+    avatarUrl:
+      "https://s120-ava-talk.zadn.vn/1/9/7/d/5/120/3fa280062bbc3a9e6a37b92a032007a3.jpg",
     createdAt: hoursAgo(7),
     lastMessageFromMe: true,
     lastMessageStatus: "seen",
@@ -121,7 +124,8 @@ export const conversations: Conversation[] = [
     username: "Doan Phan",
     lastMessage:
       "Hey, how are you? a long message in this conversation fkjdshfkjdshfiu sdkjfh sdjhjsd hfkjdsh fkjsdhf kjdshfkjdshf kjdsh",
-    avatarUrl: AppConstants.DEFAULT_AVATAR_URL,
+    avatarUrl:
+      "https://s120-25-ava-talk.zadn.vn/2/c528131e7b329653489a73a2a4e1ffb7.jpg?key=C7HOmFIsOXLXxpJ2BFUciw&time=1781797875",
     createdAt: minutesAgo(25),
     lastMessageFromMe: false,
     lastMessageStatus: "sent",
@@ -141,7 +145,8 @@ export const conversations: Conversation[] = [
     id: 32,
     username: "Duy Thanh Lieu",
     lastMessage: "Hey, how are you?",
-    avatarUrl: AppConstants.DEFAULT_AVATAR_URL,
+    avatarUrl:
+      "https://s120-25-ava-talk.zadn.vn/110/6532bc34ff4a85eb0df7a27532f0a51f.jpg?key=ANM-KMeT3zsifWybuWQv2Q&time=1781586990",
     createdAt: daysAgo(1),
     lastMessageFromMe: false,
     lastMessageStatus: "sent",

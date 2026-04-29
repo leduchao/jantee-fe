@@ -1,6 +1,6 @@
 "use client";
 
-import { Button, Image, Stack } from "react-bootstrap";
+import { Badge, Button, Image, Stack } from "react-bootstrap";
 import styles from "./index.module.css";
 import { AppConstants } from "../../../../lib/app-constants";
 import { formatMessageTime } from "../../../../lib/utils";
@@ -29,11 +29,7 @@ export function MessageSidebar({
 }: MessageSidebarProps) {
   return (
     <div className="bg-dark rounded h-100 d-flex flex-column">
-      <Stack
-        direction="horizontal"
-        gap={3}
-        className="border-bottom border-secondary p-3 mb-3"
-      >
+      <Stack direction="horizontal" gap={3} className="p-3">
         <h4 className="fw-bold">messages</h4>
         <Stack direction="horizontal" gap={3} className="ms-auto">
           <Button size="sm" variant="link" className="text-body p-0">
@@ -54,7 +50,7 @@ export function MessageSidebar({
       </Stack>
 
       <div className={`${styles["message-list"]} `}>
-        <Stack className="p-2">
+        <Stack className="p-3" gap={1}>
           {conversations.map((message) => {
             const isUnread =
               !message.lastMessageFromMe && (message.unreadCount ?? 0) > 0;
@@ -87,7 +83,7 @@ export function MessageSidebar({
                     </h6>
 
                     <span
-                      className={`ms-auto text-muted ${styles["message-time"]}`}
+                      className={`ms-auto text-body ${styles["message-time"]}`}
                       style={{ fontSize: "0.775rem" }}
                     >
                       {formatMessageTime(message.createdAt)}
@@ -99,7 +95,9 @@ export function MessageSidebar({
                     className="align-items-center gap-2"
                   >
                     {message.lastMessageFromMe ? (
-                      <span className={styles["message-status-icon"]}>
+                      <span
+                        className={`text-success-emphasis ${styles["message-status-icon"]}`}
+                      >
                         {message.lastMessageStatus === "seen" ? (
                           <i className="bi bi-check-circle-fill" />
                         ) : (
@@ -110,7 +108,7 @@ export function MessageSidebar({
 
                     <p
                       className={`mb-0 overflow-hidden text-truncate ${
-                        isUnread ? styles["message-text-unread"] : "text-muted"
+                        isUnread ? "text-body" : "text-secondary"
                       }`}
                       style={{ fontSize: "0.875rem" }}
                     >
@@ -118,9 +116,15 @@ export function MessageSidebar({
                     </p>
 
                     {isUnread ? (
-                      <span className={styles["unread-badge"]}>
+                      <Badge
+                        pill
+                        bg="light"
+                        text="dark"
+                        style={{ fontSize: "0.675rem" }}
+                        className="ms-auto"
+                      >
                         {message.unreadCount > 99 ? "99+" : message.unreadCount}
-                      </span>
+                      </Badge>
                     ) : null}
                   </Stack>
                 </Stack>
