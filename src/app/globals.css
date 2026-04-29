@@ -17,7 +17,8 @@ body {
   max-width: 100vw;
   min-width: 768px;
   overflow-x: auto;
-  font-family: var(--system-font);
+  font-family: var(--font-sans);
+  /* font-family: var(--system-font); */
 }
 
 * {
